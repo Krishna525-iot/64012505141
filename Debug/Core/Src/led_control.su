@@ -1,0 +1,14 @@
+../Core/Src/led_control.c:48:6:initializeLEDs	8	static
+../Core/Src/led_control.c:95:6:led_pwm_setvalue	16	static
+../Core/Src/led_control.c:138:6:setLEDIntensity	16	static
+../Core/Src/led_control.c:152:6:setFieldIntensity	24	static
+../Core/Src/led_control.c:181:9:getIntensityLevel	16	static
+../Core/Src/led_control.c:187:6:handleSensorInput	24	static
+../Core/Src/led_control.c:245:6:setColorMode	24	static
+../Core/Src/led_control.c:284:6:setColorModeToEndo	24	static
+../Core/Src/led_control.c:308:6:lampOn	16	static
+../Core/Src/led_control.c:388:6:lampOff	8	static
+../Core/Src/led_control.c:392:6:setEndoMode	24	static
+../Core/Src/led_control.c:437:6:setDepthMode	32	static
+../Core/Src/led_control.c:541:6:checkDepthModeTimeout	16	static
+../Core/Src/led_control.c:561:6:smoothSetLEDIntensity	32	static

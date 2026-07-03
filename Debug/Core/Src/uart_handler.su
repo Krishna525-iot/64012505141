@@ -1,0 +1,5 @@
+../Core/Src/uart_handler.c:23:6:HAL_UART_RxCpltCallback	24	static
+../Core/Src/uart_handler.c:61:10:getRxBuffer	8	static
+../Core/Src/uart_handler.c:65:9:isDataReady	8	static
+../Core/Src/uart_handler.c:69:6:resetDataReady	8	static
+../Core/Src/uart_handler.c:73:6:setDataReady	8	static

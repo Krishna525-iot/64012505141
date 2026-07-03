@@ -1,0 +1,4 @@
+../Core/Src/adc_sensor.c:23:6:Start_ADC_DMA	1
+../Core/Src/adc_sensor.c:30:6:Stop_ADC_DMA	1
+../Core/Src/adc_sensor.c:38:6:HAL_ADC_ConvCpltCallback	2
+../Core/Src/adc_sensor.c:47:6:updateSensorStates	3

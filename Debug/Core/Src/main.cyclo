@@ -1,0 +1,15 @@
+../Drivers/CMSIS/Include/core_cm0plus.h:985:34:__NVIC_SystemReset	1
+../Core/Src/main.c:84:6:ResetUART	1
+../Core/Src/main.c:95:5:main	2
+../Core/Src/main.c:177:6:SystemClock_Config	3
+../Core/Src/main.c:223:13:MX_ADC1_Init	5
+../Core/Src/main.c:302:13:MX_I2C1_Init	4
+../Core/Src/main.c:350:13:MX_TIM1_Init	8
+../Core/Src/main.c:434:13:MX_TIM3_Init	5
+../Core/Src/main.c:487:13:MX_TIM14_Init	4
+../Core/Src/main.c:533:13:MX_TIM15_Init	6
+../Core/Src/main.c:603:13:MX_TIM16_Init	5
+../Core/Src/main.c:666:13:MX_USART1_UART_Init	5
+../Core/Src/main.c:712:13:MX_DMA_Init	1
+../Core/Src/main.c:730:13:MX_GPIO_Init	1
+../Core/Src/main.c:833:6:Error_Handler	0
